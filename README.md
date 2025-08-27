@@ -27,5 +27,5 @@ A dynamic dashboard provides a real-time overview of tasks and project progress 
 **Kanishka Sharma**  
 - Web Development Intern at **CodeClause**  
 - GitHub: [https://github.com/kanishka8590](https://github.com/kanishka8590)  
-- LinkedIn: [https://linkedin.com/in/yourprofile](https://linkedin.com/in/kanishka-sharma-13abb7351)
+- LinkedIn: [https://linkedin.com/in/kanishka-sharma-13abb7351](https://linkedin.com/in/kanishka-sharma-13abb7351)
 
